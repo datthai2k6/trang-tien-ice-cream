@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  
+  <symbol id="ktt-shield-mark" viewBox="0 0 120 140">
+    <path d="M60 6 C40 6, 26 17, 12 20 L12 84 C12 114, 34 129, 60 134 C86 129, 108 114, 108 84 L108 20 C94 17, 80 6, 60 6 Z" fill="var(--kt-green-primary, #0CA048)" />
+    <path d="M60 14 C44 14, 32 23, 20 26 L20 82 C20 107, 38 120, 60 125 C82 120, 100 107, 100 82 L100 26 C88 23, 76 14, 60 14 Z" fill="none" stroke="var(--kt-paper-ivory, #FAF5E8)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M38 40 C38 30, 45 25, 55 25 L64 25 C64 33, 71 39, 82 39 L82 86 C82 95, 74 101, 65 101 L65 126 L55 126 L55 101 C46 101, 38 95, 38 86 Z" fill="var(--kt-paper-ivory, #FAF5E8)" />
+    <rect x="48" y="38" width="5.5" height="40" rx="2.75" fill="var(--kt-green-primary, #0CA048)" />
+    <rect x="66.5" y="45" width="5.5" height="33" rx="2.75" fill="var(--kt-green-primary, #0CA048)" />
+    <path d="M38 80 Q49 74, 60 80 T82 80" fill="none" stroke="var(--kt-green-primary, #0CA048)" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M47 104 C44 109, 43 114, 47 116 C51 116, 51 110, 47 104 Z" fill="var(--kt-paper-ivory, #FAF5E8)" />
+  </symbol>
+
+  
+  <symbol id="ktt-logo-primary" viewBox="0 0 440 130">
+    <use href="#ktt-shield-mark" x="8" y="5" width="100" height="118" />
+    <line x1="122" y1="22" x2="122" y2="108" stroke="var(--kt-sku-marigold, #FFC719)" stroke-width="2" stroke-linecap="round" />
+    <text x="138" y="56" font-family="Anton, Montserrat, sans-serif" font-size="36" font-weight="900" letter-spacing="1.5" fill="var(--kt-green-primary, #0CA048)">KEM TRÀNG TIỀN</text>
+    <text x="139" y="82" font-family="Montserrat, sans-serif" font-size="15" font-weight="800" letter-spacing="4" fill="var(--kt-ink-charcoal, #1F2419)">SINCE 1958</text>
+    <text x="139" y="110" font-family="&#39;Dancing Script&#39;, cursive" font-size="22" font-weight="700" fill="var(--kt-green-archival, #1A934C)">Hương vị vượt thời gian</text>
+  </symbol>
+
+  
+  <symbol id="ktt-logo-stacked" viewBox="0 0 300 250">
+    <use href="#ktt-shield-mark" x="95" y="8" width="110" height="130" />
+    <text x="150" y="176" text-anchor="middle" font-family="Anton, Montserrat, sans-serif" font-size="32" font-weight="900" letter-spacing="1.5" fill="var(--kt-green-primary, #0CA048)">KEM TRÀNG TIỀN</text>
+    <line x1="85" y1="188" x2="215" y2="188" stroke="var(--kt-sku-marigold, #FFC719)" stroke-width="2" stroke-linecap="round" />
+    <text x="150" y="209" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="13" font-weight="800" letter-spacing="3.5" fill="var(--kt-ink-charcoal, #1F2419)">SINCE 1958</text>
+    <text x="150" y="236" text-anchor="middle" font-family="&#39;Dancing Script&#39;, cursive" font-size="20" font-weight="700" fill="var(--kt-green-archival, #1A934C)">Hương vị vượt thời gian</text>
+  </symbol>
+
+  
+  <symbol id="ktt-badge-stamp" viewBox="0 0 240 240">
+    <defs>
+      <path id="ktt-arc-top" d="M 48,120 A 72,72 0 1,1 192,120" fill="none" />
+      <path id="ktt-arc-bot" d="M 44,128 A 76,76 0 0,0 196,128" fill="none" />
+    </defs>
+    <circle cx="120" cy="120" r="102" fill="var(--kt-paper-ivory, #FAF5E8)" stroke="var(--kt-green-primary, #0CA048)" stroke-width="3" stroke-dasharray="4 5" stroke-linecap="round" />
+    <circle cx="120" cy="120" r="94" fill="none" stroke="var(--kt-green-primary, #0CA048)" stroke-width="2" />
+    <circle cx="120" cy="120" r="58" fill="none" stroke="var(--kt-sku-marigold, #FFC719)" stroke-width="1.5" />
+    <use href="#ktt-shield-mark" x="82" y="72" width="76" height="90" />
+    <text font-family="Anton, Montserrat, sans-serif" font-size="16" font-weight="800" letter-spacing="2.5" fill="var(--kt-green-primary, #0CA048)">
+      <textPath href="#ktt-arc-top" startOffset="50%" text-anchor="middle">KEM TRÀNG TIỀN</textPath>
+    </text>
+    <text font-family="Montserrat, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.8" fill="var(--kt-ink-charcoal, #1F2419)">
+      <textPath href="#ktt-arc-bot" startOffset="50%" text-anchor="middle">35 TRÀNG TIỀN • SINCE 1958</textPath>
+    </text>
+    <g stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="1.75" fill="none" stroke-linecap="round" opacity="0.75">
+      <path d="M8 106 Q26 98, 44 106 T80 106" />
+      <path d="M10 118 Q28 110, 46 118 T82 118" />
+      <path d="M12 130 Q30 122, 48 130 T84 130" />
+      <path d="M156 106 Q174 98, 192 106 T228 106" />
+      <path d="M158 118 Q176 110, 194 118 T230 118" />
+      <path d="M160 130 Q178 122, 196 130 T232 130" />
+    </g>
+  </symbol>
+
+  
+  <symbol id="ktt-clearspace-grid" viewBox="0 0 360 260">
+    <rect x="12" y="12" width="336" height="236" rx="8" fill="var(--kt-paper-ivory, #FAF5E8)" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="1.5" />
+    <rect x="44" y="40" width="272" height="180" fill="none" stroke="var(--kt-green-primary, #0CA048)" stroke-width="1.25" stroke-dasharray="5 4" />
+    <rect x="12" y="12" width="32" height="28" fill="var(--kt-sku-marigold, #FFC719)" opacity="0.35" />
+    <rect x="316" y="12" width="32" height="28" fill="var(--kt-sku-marigold, #FFC719)" opacity="0.35" />
+    <rect x="12" y="220" width="32" height="28" fill="var(--kt-sku-marigold, #FFC719)" opacity="0.35" />
+    <rect x="316" y="220" width="32" height="28" fill="var(--kt-sku-marigold, #FFC719)" opacity="0.35" />
+    <text x="28" y="31" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="11" font-weight="800" fill="var(--kt-ink-charcoal, #1F2419)">K</text>
+    <text x="332" y="31" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="11" font-weight="800" fill="var(--kt-ink-charcoal, #1F2419)">K</text>
+    <text x="28" y="238" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="11" font-weight="800" fill="var(--kt-ink-charcoal, #1F2419)">K</text>
+    <text x="332" y="238" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="11" font-weight="800" fill="var(--kt-ink-charcoal, #1F2419)">K</text>
+    <use href="#ktt-logo-stacked" x="48" y="38" width="264" height="184" />
+    <text x="180" y="239" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="9.5" font-weight="700" fill="var(--kt-ink-charcoal, #1F2419)">MIN CLEAR SPACE = K-HEIGHT • MIN WIDTH 120PX</text>
+  </symbol>
+
+  
+  <symbol id="ktt-icon-kem-que" viewBox="0 0 120 120">
+    <rect x="53" y="74" width="14" height="36" rx="7" fill="var(--kt-sku-marigold, #FFC719)" fill-opacity="0.35" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M36 26 C36 16, 44 10, 56 10 L65 10 C66 19, 73 25, 84 25 L84 68 C84 75, 78 80, 71 80 L49 80 C42 80, 36 75, 36 68 Z" fill="var(--kt-paper-ivory, #FAF5E8)" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M49 26 L49 62 M71 33 L71 62" stroke="var(--kt-green-primary, #0CA048)" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M36 58 Q48 52, 60 58 T84 58" fill="none" stroke="var(--kt-green-primary, #0CA048)" stroke-width="2" stroke-linecap="round" />
+    <path d="M46 80 C44 86, 44 90, 47 92 C50 92, 50 86, 46 80 Z" fill="var(--kt-paper-ivory, #FAF5E8)" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="1.75" />
+    <circle cx="60" cy="94" r="3.5" fill="var(--kt-green-primary, #0CA048)" />
+    <path d="M24 22 L28 22 M26 20 L26 24 M94 42 L98 42 M96 40 L96 44" stroke="var(--kt-sku-marigold, #FFC719)" stroke-width="2" stroke-linecap="round" />
+  </symbol>
+
+  
+  <symbol id="ktt-icon-oc-que" viewBox="0 0 120 120">
+    <path d="M35 56 L60 110 L85 56 Z" fill="var(--kt-sku-marigold, #FFC719)" fill-opacity="0.32" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="2.2" stroke-linejoin="round" />
+    <rect x="32" y="50" width="56" height="9" rx="3" fill="var(--kt-sku-marigold, #FFC719)" fill-opacity="0.55" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="2" />
+    <path d="M41 66 L72 86 M47 80 L67 95 M79 66 L48 86 M73 80 L53 95" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M35 50 C31 44, 34 36, 41 35 C41 27, 48 21, 56 21 C57 14, 62 10, 67 8 C67 16, 74 21, 79 26 C84 31, 88 41, 85 50 Z" fill="var(--kt-paper-ivory, #FAF5E8)" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M42 40 Q58 34, 77 39 M46 29 Q60 25, 71 29" fill="none" stroke="var(--kt-green-primary, #0CA048)" stroke-width="2" stroke-linecap="round" />
+  </symbol>
+
+  
+  <symbol id="ktt-icon-kem-ly" viewBox="0 0 120 120">
+    <path d="M72 48 L88 18" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="2.2" stroke-linecap="round" />
+    <ellipse cx="89" cy="16" rx="4" ry="6" transform="rotate(28 89 16)" fill="var(--kt-sku-marigold, #FFC719)" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="1.8" />
+    <path d="M34 56 C34 41, 45 34, 56 36 C65 30, 82 36, 86 56 Z" fill="var(--kt-paper-ivory, #FAF5E8)" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="2.2" stroke-linejoin="round" />
+    <path d="M44 45 Q52 40, 60 44" fill="none" stroke="var(--kt-green-primary, #0CA048)" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M26 56 L94 56 L84 94 C83 98, 79 101, 75 101 L45 101 C41 101, 37 98, 36 94 Z" fill="var(--kt-paper-ivory, #FAF5E8)" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="2.2" stroke-linejoin="round" />
+    <rect x="28" y="63" width="64" height="15" fill="var(--kt-green-primary, #0CA048)" fill-opacity="0.2" stroke="var(--kt-green-primary, #0CA048)" stroke-width="1.6" />
+    <path d="M45 81 L48 97 M60 81 L60 97 M75 81 L72 97" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="1.6" stroke-linecap="round" />
+    <path d="M42 101 L78 101 L82 108 L38 108 Z" fill="var(--kt-sku-marigold, #FFC719)" fill-opacity="0.45" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="2" stroke-linejoin="round" />
+  </symbol>
+
+  
+  <symbol id="ktt-icon-kem-com-mochi" viewBox="0 0 120 120">
+    <ellipse cx="45" cy="64" rx="28" ry="20" fill="var(--kt-paper-ivory, #FAF5E8)" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="2.2" />
+    <path d="M52 50 C70 40, 96 48, 96 68 C96 80, 82 88, 65 86 C52 84, 46 72, 52 50 Z" fill="var(--kt-paper-ivory, #FAF5E8)" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="2.2" stroke-linejoin="round" />
+    <path d="M56 54 C70 50, 82 60, 74 78 C64 82, 54 72, 56 54 Z" fill="var(--kt-green-primary, #0CA048)" fill-opacity="0.28" stroke="var(--kt-green-primary, #0CA048)" stroke-width="1.8" />
+    <path d="M24 92 Q60 98, 96 92" fill="none" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="1.8" stroke-linecap="round" />
+    <ellipse cx="32" cy="98" rx="5" ry="2.5" transform="rotate(-15 32 98)" fill="var(--kt-green-primary, #0CA048)" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="1.3" />
+    <ellipse cx="46" cy="102" rx="5.5" ry="2.5" transform="rotate(12 46 102)" fill="var(--kt-sku-marigold, #FFC719)" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="1.3" />
+    <ellipse cx="62" cy="100" rx="5" ry="2.5" transform="rotate(-8 62 100)" fill="var(--kt-green-primary, #0CA048)" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="1.3" />
+    <ellipse cx="78" cy="98" rx="5" ry="2.5" transform="rotate(20 78 98)" fill="var(--kt-green-primary, #0CA048)" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="1.3" />
+    <path d="M84 34 C90 24, 102 22, 104 32 C98 38, 89 38, 84 34 Z" fill="var(--kt-green-primary, #0CA048)" fill-opacity="0.22" stroke="var(--kt-green-primary, #0CA048)" stroke-width="1.75" stroke-linejoin="round" />
+  </symbol>
+
+  
+  <symbol id="ktt-arch-trangtien" viewBox="0 0 420 200">
+    <g fill="none" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="24" y="34" width="372" height="144" fill="var(--kt-paper-ivory, #FAF5E8)" />
+      <path d="M32 20 H388 V34 H32 Z" fill="var(--kt-paper-ivory, #FAF5E8)" />
+      <path d="M164 12 H256 V34 H164 Z" fill="var(--kt-paper-ivory, #FAF5E8)" />
+      <path d="M50 20 V34 M68 20 V34 M86 20 V34 M104 20 V34 M122 20 V34 M140 20 V34 M280 20 V34 M298 20 V34 M316 20 V34 M334 20 V34 M352 20 V34 M370 20 V34" stroke-width="1.3" />
+      <line x1="18" y1="34" x2="402" y2="34" stroke-width="2.2" />
+      <line x1="22" y1="40" x2="398" y2="40" stroke-width="1.3" />
+      <path d="M46 96 V62 A18 18 0 0 1 82 62 V96 Z" fill="var(--kt-sku-marigold, #FFC719)" fill-opacity="0.16" />
+      <line x1="64" y1="44" x2="64" y2="96" />
+      <line x1="46" y1="68" x2="82" y2="68" />
+      <path d="M104 96 V62 A18 18 0 0 1 140 62 V96 Z" fill="var(--kt-sku-marigold, #FFC719)" fill-opacity="0.16" />
+      <line x1="122" y1="44" x2="122" y2="96" />
+      <line x1="104" y1="68" x2="140" y2="68" />
+      <rect x="164" y="50" width="92" height="42" rx="3" fill="var(--kt-green-primary, #0CA048)" fill-opacity="0.15" stroke="var(--kt-green-primary, #0CA048)" stroke-width="1.8" />
+      <text x="210" y="68" text-anchor="middle" font-family="Anton, Montserrat, sans-serif" font-size="11" font-weight="800" letter-spacing="0.8" fill="var(--kt-green-primary, #0CA048)" stroke="none">KEM TRÀNG TIỀN</text>
+      <text x="210" y="83" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="8.5" font-weight="800" letter-spacing="1" fill="var(--kt-ink-charcoal, #1F2419)" stroke="none">35 TRÀNG TIỀN • 1958</text>
+      <path d="M280 96 V62 A18 18 0 0 1 316 62 V96 Z" fill="var(--kt-sku-marigold, #FFC719)" fill-opacity="0.16" />
+      <line x1="298" y1="44" x2="298" y2="96" />
+      <line x1="280" y1="68" x2="316" y2="68" />
+      <path d="M338 96 V62 A18 18 0 0 1 374 62 V96 Z" fill="var(--kt-sku-marigold, #FFC719)" fill-opacity="0.16" />
+      <line x1="356" y1="44" x2="356" y2="96" />
+      <line x1="338" y1="68" x2="374" y2="68" />
+      <line x1="24" y1="106" x2="396" y2="106" stroke-width="2" />
+      <path d="M20 106 L30 118 H390 L400 106" fill="var(--kt-green-primary, #0CA048)" fill-opacity="0.2" />
+      <path d="M44 178 V136 A20 20 0 0 1 84 136 V178" stroke-width="1.9" />
+      <path d="M102 178 V136 A20 20 0 0 1 142 136 V178" stroke-width="1.9" />
+      <path d="M174 178 V132 A36 36 0 0 1 246 132 V178" stroke-width="2.2" fill="var(--kt-green-primary, #0CA048)" fill-opacity="0.08" />
+      <path d="M278 178 V136 A20 20 0 0 1 318 136 V178" stroke-width="1.9" />
+      <path d="M336 178 V136 A20 20 0 0 1 376 136 V178" stroke-width="1.9" />
+      <line x1="10" y1="178" x2="410" y2="178" stroke-width="2.4" />
+    </g>
+  </symbol>
+
+  
+  <symbol id="ktt-arch-hanoi-oldquarter" viewBox="0 0 360 180">
+    <g fill="none" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M26 154 V78 L58 56 L90 78 V154 Z" fill="var(--kt-paper-ivory, #FAF5E8)" />
+      <path d="M90 154 V66 L124 46 L158 66 V154 Z" fill="var(--kt-paper-ivory, #FAF5E8)" />
+      <path d="M158 154 V58 H222 V154 Z" fill="var(--kt-paper-ivory, #FAF5E8)" />
+      <path d="M154 58 L190 36 L226 58 Z" fill="var(--kt-green-primary, #0CA048)" fill-opacity="0.2" />
+      <path d="M222 154 V72 L258 48 L294 72 V154 Z" fill="var(--kt-paper-ivory, #FAF5E8)" />
+      <path d="M294 154 V84 L322 68 L344 84 V154 Z" fill="var(--kt-paper-ivory, #FAF5E8)" />
+      <path d="M20 82 L58 56 L96 82 M84 70 L124 46 L164 70 M216 76 L258 48 L300 76" stroke-width="2.2" />
+      <rect x="46" y="88" width="24" height="26" />
+      <rect x="110" y="78" width="28" height="28" />
+      <path d="M174 104 V80 A16 16 0 0 1 206 80 V104 Z" fill="var(--kt-sku-marigold, #FFC719)" fill-opacity="0.22" />
+      <rect x="244" y="84" width="28" height="24" />
+      <line x1="102" y1="112" x2="146" y2="112" stroke-width="2" />
+      <line x1="166" y1="114" x2="214" y2="114" stroke-width="2" />
+      <path d="M44 154 V124 H72 V154 M110 154 V122 H138 V154 M176 154 V122 H204 V154 M242 154 V124 H274 V154" />
+      <circle cx="318" cy="104" r="6" fill="var(--kt-sku-marigold, #FFC719)" />
+      <line x1="10" y1="154" x2="350" y2="154" stroke-width="2.2" />
+    </g>
+  </symbol>
+
+  
+  <symbol id="ktt-arch-opera-hoguom" viewBox="0 0 420 180">
+    <g fill="none" stroke="var(--kt-ink-charcoal, #1F2419)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M34 148 V86 H244 V148 Z" fill="var(--kt-paper-ivory, #FAF5E8)" />
+      <path d="M62 86 V54 C62 42, 216 42, 216 54 V86 Z" fill="var(--kt-green-primary, #0CA048)" fill-opacity="0.16" />
+      <path d="M96 46 L139 24 L182 46 Z" fill="var(--kt-sku-marigold, #FFC719)" fill-opacity="0.28" />
+      <path d="M48 148 V114 A10 10 0 0 1 68 114 V148 M82 148 V114 A10 10 0 0 1 102 114 V148 M129 148 V112 A10 10 0 0 1 149 112 V148 M176 148 V114 A10 10 0 0 1 196 114 V148 M210 148 V114 A10 10 0 0 1 230 114 V148" />
+      <line x1="114" y1="56" x2="114" y2="86" />
+      <line x1="139" y1="56" x2="139" y2="86" />
+      <line x1="164" y1="56" x2="164" y2="86" />
+      <path d="M294 148 L302 128 H378 L386 148 Z" fill="var(--kt-paper-ivory, #FAF5E8)" />
+      <rect x="314" y="96" width="52" height="32" fill="var(--kt-paper-ivory, #FAF5E8)" />
+      <rect x="322" y="70" width="36" height="26" fill="var(--kt-paper-ivory, #FAF5E8)" />
+      <path d="M318 70 L340 52 L362 70 Z" fill="var(--kt-sku-marigold, #FFC719)" fill-opacity="0.35" />
+      <path d="M324 128 V110 A6 6 0 0 1 336 110 V128 M344 128 V110 A6 6 0 0 1 356 110 V128" />
+      <path d="M268 156 Q304 148, 340 156 T408 156 M280 165 Q316 159, 352 165 T398 165" stroke="var(--kt-green-primary, #0CA048)" stroke-width="1.5" />
+      <line x1="16" y1="148" x2="404" y2="148" stroke-width="2.2" />
+    </g>
+  </symbol>
+</svg>
